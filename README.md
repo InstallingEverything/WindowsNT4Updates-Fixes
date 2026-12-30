@@ -99,6 +99,10 @@ own risk, and always test in a disposable VM or snapshot first.
 
 If you are a rights holder and have concerns about any file distributed here, please open an issue.
 
+## Contributing
+
+Want to submit a new hotfix, driver, or app? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ---
 
 *Compiled and maintained by [Installing Everything](https://github.com/InstallingEverything).*
