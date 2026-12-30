@@ -3,7 +3,9 @@
 A curated collection of updates, fixes, drivers, and applications for Microsoft Windows NT 4.0,
 compiled to bring the OS as close to current as possible.
 
-![Windows NT 4.0 Logo](NT4Logo.png)
+<p align="center">
+  <img src="NT4Logo.png" alt="Windows NT 4.0 Logo">
+</p>
 
 ## Table of Contents
 
@@ -32,7 +34,9 @@ essential applications for Windows NT 4.0, primarily targeting virtual machine e
 2. Mount it in your VM or burn it to a DVD.
 3. The ISO will autostart and display an interactive menu.
 
-![Autostart menu screenshot](Screenshot2.png)
+<p align="center">
+  <img src="Screenshot2.png" alt="Autostart menu screenshot">
+</p>
 
 ## Installation
 
@@ -97,7 +101,7 @@ The included drivers have been tested with:
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| VM hangs or blue-screens during setup/boot on a modern host | NT 4.0 has no multi-core or ACPI support | Configure the VM with **1 vCPU** and disable ACPI/APIC support before installing. |
+| VM hangs or blue-screens during setup/boot on a modern host | NT 4.0 has no native multi-core/ACPI support | Configure the VM with **1 vCPU** and disable ACPI/APIC support before installing. The Service Pack 6a multiprocessor hotfix (Q238891 — see [SP.md](SP.md)) is also included on the disc and should be applied once the OS is up. |
 | `STOP 0x0000007B INACCESSIBLE_BOOT_DEVICE` | Wrong virtual disk controller selected for the VM | Use a **SCSI** (BusLogic) virtual disk controller in VMware, or the controller NT 4.0's installer can see — IDE SATA/NVMe controllers are not recognized by NT 4.0's setup. |
 | Display stuck at 16 colors / low resolution after install | The generic VGA driver is all that's installed by default | Install the VMware SVGA II driver from [Drivers.md](Drivers.md) after the OS and service pack are in. |
 | No sound or USB devices detected | Default NT 4.0 install has no drivers for virtualized audio/USB hardware | Install the Sound Blaster AudioPCI and Inside Out Networks USB drivers from [Drivers.md](Drivers.md). |
@@ -110,9 +114,14 @@ of failure.
 
 ## Stats
 
-![Commits since release](https://img.shields.io/github/commits-since/InstallingEverything/WindowsNT4Updates-Fixes/latest?style=plastic&label=Commits)
-![Latest release](https://img.shields.io/github/v/release/InstallingEverything/WindowsNT4Updates-Fixes?display_name=release&style=plastic&label=Release)
-![Total downloads](https://img.shields.io/github/downloads/InstallingEverything/WindowsNT4Updates-Fixes/total?style=plastic&label=Downloads)
+<p align="center">
+  <a href="https://github.com/InstallingEverything/WindowsNT4Updates-Fixes/compare/V1.1.1...main"><img src="https://img.shields.io/github/commits-since/InstallingEverything/WindowsNT4Updates-Fixes/V1.1.1?style=plastic&label=Commits" alt="Commits since release"></a>
+  <a href="https://github.com/InstallingEverything/WindowsNT4Updates-Fixes/releases/tag/V1.1.1"><img src="https://img.shields.io/github/v/release/InstallingEverything/WindowsNT4Updates-Fixes?display_name=release&style=plastic&label=Release" alt="Latest release"></a>
+  <a href="https://github.com/InstallingEverything/WindowsNT4Updates-Fixes/releases"><img src="https://img.shields.io/github/downloads/InstallingEverything/WindowsNT4Updates-Fixes/total?style=plastic&label=Downloads" alt="Total downloads"></a>
+</p>
+
+> Maintainer note: the Commits/Release badges reference tag `V1.1.1` directly — bump it to the new
+> tag (and the compare link) when publishing a new release.
 
 ## License & Disclaimer
 
