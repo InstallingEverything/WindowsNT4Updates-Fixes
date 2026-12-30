@@ -1,0 +1,19 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temp/working files
+*.tmp
+*.bak
+*.log
+
+# Downloaded/extracted scratch content (e.g. unpacking a release ISO locally to test)
+/scratch/
+/tmp/
