@@ -53,6 +53,7 @@ Reboot after each major step (service pack, IE version change, driver install) b
 | [Service Packs](SP.md) | Official Microsoft service packs |
 | [Drivers](Drivers.md) | Hardware drivers (USB, audio, video) |
 | [Apps](Apps.md) | Essential applications (.NET, IE, Media Player, etc.) |
+| [Changelog](CHANGELOG.md) | What changed between releases |
 
 ## Verifying Your Download
 
