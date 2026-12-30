@@ -8,9 +8,8 @@ the "Verifying Your Download" section in [README.md](README.md) for how.
 | Release | File | SHA-256 |
 |---|---|---|
 | V1.1.1 (latest) | `NT4.V1.1.1.iso` | `58d5ae5f510f736e9066a31b2235aca14cfcdb8d3f3b4902b1deb0187e92d79d` |
-
-> Checksums for releases prior to V1.1.1 (V1.1.0, V1.0.0) have not been backfilled yet. If you need
-> one, open an issue and it can be computed from the archived release asset.
+| V1.1.0 | `NT4.Update.V1.1.0.iso` | `a878c3f85f089638cda408ea622d7cbd14fdae4cb2563c0c7295cea7d9a2140c` |
+| V1.0.0 | `NT4.Update.V1.0.iso` | `1f68653778916c66d05b333d563e0da982f489f388e03a08cadfdacb9bbd24d6` |
 
 ## In-repo Files
 
