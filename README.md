@@ -22,10 +22,28 @@ essential applications for Windows NT 4.0, primarily targeting virtual machine e
 
 ## Installation
 
+Everything below — service packs, hotfixes, Internet Explorer, Media Player, .NET/JET, apps, and
+drivers — is included on the ISO. You do not need to download anything separately.
+
 Follow the menu options in order. Items can also be accessed directly from the root of the disc:
 
 - **Service Packs** — install before any other updates
 - **Internet Explorer** — available on the root of the disc or via the menu
+
+### Recommended Install Order
+
+Installing these out of order on NT 4.0 is a common source of broken installs. Follow this order:
+
+1. **Service Pack 6a** ([SP.md](SP.md)) — install first; it is cumulative and supersedes SP1–5.
+2. **Post-SP6a hotfixes** ([Updates.md](Updates.md)) — Windows NT 4.0 system updates.
+3. **Internet Explorer** ([Apps.md](Apps.md)) — pick the version your apps require, then apply the
+   matching IE updates from [Updates.md](Updates.md).
+4. **Windows Media Player 6.4** — then its updates from [Updates.md](Updates.md).
+5. **Windows Installer, .NET Framework 1.1, JET 4.0 SP8** ([Apps.md](Apps.md)) — in that order, only
+   if a specific app you plan to install requires them.
+6. **Drivers** ([Drivers.md](Drivers.md)) — install last, after the OS and runtime updates are in place.
+
+Reboot after each major step (service pack, IE version change, driver install) before continuing.
 
 ## Contents
 
@@ -35,6 +53,23 @@ Follow the menu options in order. Items can also be accessed directly from the r
 | [Service Packs](SP.md) | Official Microsoft service packs |
 | [Drivers](Drivers.md) | Hardware drivers (USB, audio, video) |
 | [Apps](Apps.md) | Essential applications (.NET, IE, Media Player, etc.) |
+
+## Verifying Your Download
+
+Each release ISO's SHA-256 checksum is published in [CHECKSUMS.md](CHECKSUMS.md). Verify your
+download before mounting it:
+
+```powershell
+# Windows (PowerShell)
+Get-FileHash .\NT4.V1.1.1.iso -Algorithm SHA256
+```
+
+```bash
+# Linux / macOS
+sha256sum NT4.V1.1.1.iso
+```
+
+Compare the result against the value listed for that release in [CHECKSUMS.md](CHECKSUMS.md).
 
 ## Compatibility
 
@@ -48,6 +83,20 @@ The included drivers have been tested with:
 ![Commits since release](https://img.shields.io/github/commits-since/InstallingEverything/WindowsNT4Updates-Fixes/latest?style=plastic&label=Commits)
 ![Latest release](https://img.shields.io/github/v/release/InstallingEverything/WindowsNT4Updates-Fixes?display_name=release&style=plastic&label=Release)
 ![Total downloads](https://img.shields.io/github/downloads/InstallingEverything/WindowsNT4Updates-Fixes/total?style=plastic&label=Downloads)
+
+## License & Disclaimer
+
+This project's own content — documentation, ISO menu/scripts, and curation — is licensed under the
+[MIT License](LICENSE).
+
+The service packs, hotfixes, drivers, and application installers bundled on the release ISOs are
+the property of Microsoft Corporation (and, for individual drivers, their respective vendors) and
+are redistributed here unmodified, for archival and VM-compatibility purposes only. This project
+is not affiliated with, endorsed by, or sponsored by Microsoft. All trademarks belong to their
+respective owners. These files are provided "as is," with no warranty of any kind — use at your
+own risk, and always test in a disposable VM or snapshot first.
+
+If you are a rights holder and have concerns about any file distributed here, please open an issue.
 
 ---
 
