@@ -5,6 +5,20 @@ compiled to bring the OS as close to current as possible.
 
 ![Windows NT 4.0 Logo](NT4Logo.png)
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Getting Started](#getting-started)
+- [Installation](#installation)
+  - [Recommended Install Order](#recommended-install-order)
+- [Contents](#contents)
+- [Verifying Your Download](#verifying-your-download)
+- [Compatibility](#compatibility)
+- [Known Issues / Troubleshooting](#known-issues--troubleshooting)
+- [Stats](#stats)
+- [License & Disclaimer](#license--disclaimer)
+- [Contributing](#contributing)
+
 ## Overview
 
 This project provides a bootable ISO containing service packs, hotfixes, drivers, and
