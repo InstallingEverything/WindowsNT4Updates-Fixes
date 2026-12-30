@@ -79,6 +79,21 @@ The included drivers have been tested with:
 - VMware Workstation (all drivers supported, including SVGA II video)
 - PCem and VirtualBox (audio and USB drivers only — video driver is VMware-specific)
 
+## Known Issues / Troubleshooting
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| VM hangs or blue-screens during setup/boot on a modern host | NT 4.0 has no multi-core or ACPI support | Configure the VM with **1 vCPU** and disable ACPI/APIC support before installing. |
+| `STOP 0x0000007B INACCESSIBLE_BOOT_DEVICE` | Wrong virtual disk controller selected for the VM | Use a **SCSI** (BusLogic) virtual disk controller in VMware, or the controller NT 4.0's installer can see — IDE SATA/NVMe controllers are not recognized by NT 4.0's setup. |
+| Display stuck at 16 colors / low resolution after install | The generic VGA driver is all that's installed by default | Install the VMware SVGA II driver from [Drivers.md](Drivers.md) after the OS and service pack are in. |
+| No sound or USB devices detected | Default NT 4.0 install has no drivers for virtualized audio/USB hardware | Install the Sound Blaster AudioPCI and Inside Out Networks USB drivers from [Drivers.md](Drivers.md). |
+| ISO doesn't autostart | Autorun is disabled or not supported by the VM/host | Open the mounted drive in Explorer/File Manager and run the menu executable at the root of the disc manually. |
+| Service pack or hotfix install hangs or fails | Installed out of order, or running with more than 1 vCPU | Follow the [Recommended Install Order](#recommended-install-order); drop to 1 vCPU for the install. |
+| Downloaded ISO won't mount or looks corrupted | Incomplete or corrupted download | Verify the file against [CHECKSUMS.md](CHECKSUMS.md) and re-download if it doesn't match. |
+
+Hit something not listed here? Open an issue with your VM platform, host CPU, and the exact point
+of failure.
+
 ## Stats
 
 ![Commits since release](https://img.shields.io/github/commits-since/InstallingEverything/WindowsNT4Updates-Fixes/latest?style=plastic&label=Commits)
